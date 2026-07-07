@@ -245,7 +245,3 @@ Building Nexora has given me hands on, end to end experience in:
 - Expand the audit log to cover all write operations consistently across every module
 
 ---
-
-## License
-
-This repository is shared for educational and portfolio purposes. The code and database design are original work and may be referenced with attribution to this repository.
